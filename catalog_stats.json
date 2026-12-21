@@ -44607,6 +44607,67 @@
           "type": "Collection"
         }
       }
+    },
+    {
+      "date": "2026-12-19",
+      "total_users": 3039,
+      "total_datasets": 10,
+      "catalog_total_users": 3039,
+      "catalog_total_datasets": 10,
+      "datasets": {
+        "projects/neon-prod-earthengine/assets/CHM/001": {
+          "users": 169,
+          "title": "NEON Canopy Height Model (CHM)",
+          "type": "Collection"
+        },
+        "projects/neon-prod-earthengine/assets/HSI_REFL/002": {
+          "users": 125,
+          "title": "NEON Surface Bidirectional Reflectance",
+          "type": "Collection"
+        },
+        "projects/neon-prod-earthengine/assets/HSI_REFL/001": {
+          "users": 137,
+          "title": "NEON Surface Directional Reflectance",
+          "type": "Collection"
+        },
+        "projects/neon-prod-earthengine/assets/RGB/001": {
+          "users": 118,
+          "title": "NEON RGB Camera Imagery",
+          "type": "Collection"
+        },
+        "projects/neon-prod-earthengine/assets/DEM/001": {
+          "users": 113,
+          "title": "NEON Digital Elevation Model (DEM)",
+          "type": "Collection"
+        }
+      },
+      "catalog_datasets": {
+        "projects/neon-prod-earthengine/assets/CHM/001": {
+          "users": 169,
+          "title": "NEON Canopy Height Model (CHM)",
+          "type": "Collection"
+        },
+        "projects/neon-prod-earthengine/assets/HSI_REFL/002": {
+          "users": 125,
+          "title": "NEON Surface Bidirectional Reflectance",
+          "type": "Collection"
+        },
+        "projects/neon-prod-earthengine/assets/HSI_REFL/001": {
+          "users": 137,
+          "title": "NEON Surface Directional Reflectance",
+          "type": "Collection"
+        },
+        "projects/neon-prod-earthengine/assets/RGB/001": {
+          "users": 118,
+          "title": "NEON RGB Camera Imagery",
+          "type": "Collection"
+        },
+        "projects/neon-prod-earthengine/assets/DEM/001": {
+          "users": 113,
+          "title": "NEON Digital Elevation Model (DEM)",
+          "type": "Collection"
+        }
+      }
     }
   ],
   "data_type": "moving_window",
@@ -44616,26 +44677,26 @@
     "catalog_url": "https://storage.googleapis.com/earthengine-stac/catalog/neon-prod-earthengine/catalog.json",
     "catalog_id": "neon-prod-earthengine",
     "catalog_title": "National Ecological Observatory Network",
-    "last_updated": "2026-12-20T22:17:10.935814"
+    "last_updated": "2026-12-21T22:15:30.051627"
   },
   "summary": {
     "total_datasets": 10,
-    "total_usage_events": 768,
-    "latest_total_users": 3177,
-    "avg_users_per_dataset": 317.7,
+    "total_usage_events": 769,
+    "latest_total_users": 3039,
+    "avg_users_per_dataset": 303.9,
     "date_range": {
       "start": "2024-09-06",
-      "end": "2026-12-18"
+      "end": "2026-12-19"
     },
-    "growth_rate": 674.88
+    "growth_rate": 641.22
   },
   "catalog_summary": {
     "total_catalog_datasets": 10,
-    "latest_catalog_total_users": 3177,
+    "latest_catalog_total_users": 3039,
     "catalog_percentage_of_datasets": 100.0,
     "catalog_percentage_of_users": 100.0,
-    "avg_users_per_catalog_dataset": 317.7,
-    "catalog_growth_rate": 674.88
+    "avg_users_per_catalog_dataset": 303.9,
+    "catalog_growth_rate": 641.22
   },
   "peaks": {
     "peak_snapshot": {
@@ -44702,8 +44763,8 @@
     "peak_dataset": {
       "id": "projects/neon-prod-earthengine/assets/CHM/001",
       "title": "NEON Canopy Height Model (CHM)",
-      "total_users": 168,
-      "avg_users": 185.55,
+      "total_users": 169,
+      "avg_users": 186.62,
       "type": "Collection"
     },
     "peak_catalog_snapshot": {
@@ -44770,44 +44831,44 @@
     "peak_catalog_dataset": {
       "id": "projects/neon-prod-earthengine/assets/CHM/001",
       "title": "NEON Canopy Height Model (CHM)",
-      "total_users": 168,
-      "avg_users": 185.55,
+      "total_users": 169,
+      "avg_users": 186.62,
       "type": "Collection"
     }
   },
   "dataset_rankings": {
     "projects/neon-prod-earthengine/assets/RGB/001": {
-      "avg_users": 186.46,
-      "total_users": 191682,
-      "appearances": 1028,
+      "avg_users": 186.42,
+      "total_users": 192013,
+      "appearances": 1030,
       "title": "NEON RGB Camera Imagery",
       "type": "Collection"
     },
     "projects/neon-prod-earthengine/assets/CHM/001": {
-      "avg_users": 185.55,
-      "total_users": 191115,
-      "appearances": 1030,
+      "avg_users": 186.62,
+      "total_users": 192597,
+      "appearances": 1032,
       "title": "NEON Canopy Height Model (CHM)",
       "type": "Collection"
     },
     "projects/neon-prod-earthengine/assets/HSI_REFL/001": {
-      "avg_users": 109.09,
-      "total_users": 99383,
-      "appearances": 911,
+      "avg_users": 109.34,
+      "total_users": 99831,
+      "appearances": 913,
       "title": "NEON Surface Directional Reflectance",
       "type": "Collection"
     },
     "projects/neon-prod-earthengine/assets/DEM/001": {
-      "avg_users": 126.2,
-      "total_users": 121658,
-      "appearances": 964,
+      "avg_users": 126.25,
+      "total_users": 121959,
+      "appearances": 966,
       "title": "NEON Digital Elevation Model (DEM)",
       "type": "Collection"
     },
     "projects/neon-prod-earthengine/assets/HSI_REFL/002": {
-      "avg_users": 127.25,
-      "total_users": 117320,
-      "appearances": 922,
+      "avg_users": 127.49,
+      "total_users": 117797,
+      "appearances": 924,
       "title": "NEON Surface Bidirectional Reflectance",
       "type": "Collection"
     },
@@ -44821,37 +44882,37 @@
   },
   "catalog_dataset_rankings": {
     "projects/neon-prod-earthengine/assets/RGB/001": {
-      "avg_users": 186.46,
-      "total_users": 191682,
-      "appearances": 1028,
+      "avg_users": 186.42,
+      "total_users": 192013,
+      "appearances": 1030,
       "title": "NEON RGB Camera Imagery",
       "type": "Collection"
     },
     "projects/neon-prod-earthengine/assets/CHM/001": {
-      "avg_users": 185.55,
-      "total_users": 191115,
-      "appearances": 1030,
+      "avg_users": 186.62,
+      "total_users": 192597,
+      "appearances": 1032,
       "title": "NEON Canopy Height Model (CHM)",
       "type": "Collection"
     },
     "projects/neon-prod-earthengine/assets/HSI_REFL/001": {
-      "avg_users": 109.09,
-      "total_users": 99383,
-      "appearances": 911,
+      "avg_users": 109.34,
+      "total_users": 99831,
+      "appearances": 913,
       "title": "NEON Surface Directional Reflectance",
       "type": "Collection"
     },
     "projects/neon-prod-earthengine/assets/DEM/001": {
-      "avg_users": 126.2,
-      "total_users": 121658,
-      "appearances": 964,
+      "avg_users": 126.25,
+      "total_users": 121959,
+      "appearances": 966,
       "title": "NEON Digital Elevation Model (DEM)",
       "type": "Collection"
     },
     "projects/neon-prod-earthengine/assets/HSI_REFL/002": {
-      "avg_users": 127.25,
-      "total_users": 117320,
-      "appearances": 922,
+      "avg_users": 127.49,
+      "total_users": 117797,
+      "appearances": 924,
       "title": "NEON Surface Bidirectional Reflectance",
       "type": "Collection"
     },
@@ -49465,6 +49526,12 @@
       "user_change": 28,
       "dataset_change": 0,
       "user_change_pct": 0.89
+    },
+    {
+      "date": "2026-12-19",
+      "user_change": -138,
+      "dataset_change": 0,
+      "user_change_pct": -4.34
     }
   ],
   "catalog_snapshot_trends": [
@@ -54069,6 +54136,12 @@
       "user_change": 28,
       "dataset_change": 0,
       "user_change_pct": 0.89
+    },
+    {
+      "date": "2026-12-19",
+      "user_change": -138,
+      "dataset_change": 0,
+      "user_change_pct": -4.34
     }
   ]
 }
